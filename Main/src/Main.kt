@@ -11,10 +11,13 @@ fun main() {
     println(newVehicle.drive())
 
     val person = Person()
+    person.nickName = "Harrison"
+    person.nickName = "Kofison"
+    println(person.nickName)
 
-    for(i in 10 downTo 1 step 2){
-        println(i)
-    }
+//    for(i in 10 downTo 1 step 2){
+//        println(i)
+//    }
 
 
 //   var name = "Julius"

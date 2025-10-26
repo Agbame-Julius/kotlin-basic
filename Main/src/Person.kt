@@ -1,16 +1,30 @@
-class Person(var firstName: String, var lastName: String) {
+class Person(val firstName: String = "Peter", val lastName: String = "Harry") {
+    var nickName: String? = null
 
-    // the init blocks will always execute before the secondary constructor
-    init {
-        println("This is the first init")
-    }
+        // overriding the default setter and getter
+        set(value) {
+            field = value
+            println("New nickname is $value")
+        }
 
-    //secondary constructor
-    constructor(): this("Harry", "Potter"){
-        println("This is the secondary constructor")
-    }
+        get() {
+            println("The returned value is $field")
+            return field
+        }
 
-    init {
-        println("This is the second init")
-    }
+
+
+//    // the init blocks will always execute before the secondary constructor
+//    init {
+//        println("This is the first init")
+//    }
+//
+//    //secondary constructor
+//    constructor(): this("Harry", "Potter"){
+//        println("This is the secondary constructor")
+//    }
+//
+//    init {
+//        println("This is the second init")
+//    }
 }
